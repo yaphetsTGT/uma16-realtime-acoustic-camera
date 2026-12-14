@@ -1,4 +1,4 @@
-# Class with the side thread: audio analysis (whiteboard concept, IMG_8414.HEIC)
+# Side thread: audio analysis
 #
 #   [audio queue] ──► AGC ──► detector ──► [result queue]
 #
