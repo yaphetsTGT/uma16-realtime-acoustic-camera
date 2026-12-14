@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/36341009/README.md)
 # Real-Time Acoustic Camera Pipeline (miniDSP UMA-16)
 
 Bachelor's thesis work: *Implementation of a lightweight Python interface for a microphone array*
